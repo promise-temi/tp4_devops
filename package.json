@@ -13,5 +13,8 @@
     "eslint": "^9.39.5",
     "globals": "^17.15.0",
     "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "lint": "^1.2.2"
   }
 }
